@@ -1,0 +1,73 @@
+{
+ "facts": {
+  "train": 10969,
+  "test": 2698,
+  "classes": 42,
+  "ms": 34.15949243894765,
+  "mb": 16.235399,
+  "accuracy": 87.39807264640474,
+  "f1": 85.63224317827994,
+  "base_accuracy": 25.87101556708673,
+  "base_f1": 22.24946626338318
+ },
+ "labels": [
+  "achichuk",
+  "airan-katyk",
+  "asip",
+  "bauyrsak",
+  "beshbarmak-w-kazy",
+  "beshbarmak-wo-kazy",
+  "chak-chak",
+  "cheburek",
+  "doner-lavash",
+  "doner-nan",
+  "hvorost",
+  "irimshik",
+  "kattama-nan",
+  "kazy-karta",
+  "kurt",
+  "kuyrdak",
+  "kymyz-kymyran",
+  "lagman-fried",
+  "lagman-w-soup",
+  "lagman-wo-soup",
+  "manty",
+  "naryn",
+  "nauryz-kozhe",
+  "orama",
+  "plov",
+  "samsa",
+  "shashlyk-chicken",
+  "shashlyk-chicken-v",
+  "shashlyk-kuskovoi",
+  "shashlyk-kuskovoi-v",
+  "shashlyk-minced-meat",
+  "sheep-head",
+  "shelpek",
+  "shorpa",
+  "soup-plain",
+  "sushki",
+  "suzbe",
+  "taba-nan",
+  "talkan-zhent",
+  "tushpara-fried",
+  "tushpara-w-soup",
+  "tushpara-wo-soup"
+ ],
+ "arch": "efficientnet_b0",
+ "data": "Central Asian Food Dataset (ISSAI), CC BY-NC 4.0",
+ "input": {
+  "resize": 256,
+  "crop": 224,
+  "mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "std": [
+   0.229,
+   0.224,
+   0.225
+  ]
+ }
+}

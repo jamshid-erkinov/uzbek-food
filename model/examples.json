@@ -1,0 +1,38 @@
+[
+ {
+  "file": "examples/17.jpg",
+  "true": "shorpa",
+  "predicted": "shorpa",
+  "score": 0.9490689635276794
+ },
+ {
+  "file": "examples/3.jpg",
+  "true": "lagman-fried",
+  "predicted": "lagman-fried",
+  "score": 0.9784512519836426
+ },
+ {
+  "file": "examples/12.jpg",
+  "true": "bauyrsak",
+  "predicted": "bauyrsak",
+  "score": 0.9711998105049133
+ },
+ {
+  "file": "examples/9.jpg",
+  "true": "chak-chak",
+  "predicted": "chak-chak",
+  "score": 0.9798184633255005
+ },
+ {
+  "file": "examples/4.jpg",
+  "true": "kurt",
+  "predicted": "kurt",
+  "score": 0.911270022392273
+ },
+ {
+  "file": "examples/13.jpg",
+  "true": "asip",
+  "predicted": "shashlyk-chicken",
+  "score": 0.7968328595161438
+ }
+]

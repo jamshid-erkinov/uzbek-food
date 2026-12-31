@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which Central Asian dish is this?</title>
+<meta name="theme-color" content="#0f3a8a">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><h1 data-t="head"></h1><nav><button data-lang="en">EN</button><button data-lang="ru">RU</button><button data-lang="uz">UZ</button></nav></header>
+  <section class="table">
+    <div class="plate"><svg id="glaze" viewBox="-200 -200 400 400" aria-hidden="true"></svg><img id="photo" alt=""></div>
+    <div id="menu" aria-live="polite"><p id="name"></p><p id="what"></p><p id="also"></p></div>
+  </section>
+  <div id="try"></div>
+  <label class="go"><input type="file" id="file" accept="image/*"><span data-t="choose"></span></label>
+  <footer><p data-t="line"></p><button id="more" data-t="more"></button></footer>
+</main>
+<dialog id="details"><div>
+  <button class="x" data-close data-aria="close">×</button>
+  <h2 data-t="more"></h2><div id="notes"></div>
+  <p class="by">Jamshid Erkinov · <a href="https://jamshidbek-ml.work/">jamshidbek-ml.work</a></p>
+</div></dialog>
+<script src="text.js"></script><script src="i18n.js"></script><script src="photo.js"></script><script src="app.js"></script>
+</body>
+</html>
