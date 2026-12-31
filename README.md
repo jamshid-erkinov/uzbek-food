@@ -2,6 +2,8 @@
 
 Take a photo of a dish. The app names one of 42 dishes: plov, samsa, manty, lagman and others.
 
+<img src="docs/screenshot.jpg" width="360" alt="The app on a phone">
+
 | 2,698 test photos, 42 classes | Correct | Macro F1 |
 |---|---|---|
 | Only colours (64-colour histogram + logistic regression) | 25.9% | 22.2 |
